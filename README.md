@@ -1,8 +1,5 @@
 ### Bem-vindo ao Meu GitHub!
 
-
-<br>
-
 <div> 
   <div style="display: inline_block"><br>
     <h1>Melhores Tecnologias</h1>
@@ -13,7 +10,6 @@
     <img align="center" height="30" width="40" alt="nodejs-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
    </div>
     
-  
   <div>
     <h1>Redes Sociais</h1>
   <div> 
