@@ -23,23 +23,12 @@
 ![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
 
 <div align="start">
-Olá e bem-vindo ao meu repositório no GitHub! <br><br>
-Aqui você encontrará uma variedade de projetos, códigos e ideias que estou explorando. Sinta-se à vontade para navegar pelos diferentes diretórios e explorar o que tenho compartilhado.<br><br>
+Sou Desenvolvedor Full Stack com experiência em React, Node.js, JavaScript, TypeScript, Next.js e SQL, criando aplicações modernas, responsivas e orientadas à performance. Tenho histórico profissional em desenvolvimento web, atuando com integração de APIs, otimização de interfaces, SEO, deploy em produção e colaboração com equipes de design e produto.
 
-Sobre Mim <br><br>
-Eu sou apaixonado por tecnologia, programação e aprendizado contínuo. Sempre estou em busca de novos desafios e maneiras de expandir meu conhecimento. Este repositório é uma coleção dos meus projetos pessoais e trabalhos experimentais.<br>
+Atualmente aprofundo meus conhecimentos em algoritmos, C e estruturas de dados na 42 Porto, onde obtive a maior pontuação entre 250 participantes na Piscine.
 
-O Que Você Encontrará Aqui<br><br>
-Neste repositório, você pode esperar encontrar:<br>
+Aqui no GitHub você encontra meus projetos, estudos e experimentos com tecnologias que utilizo no dia a dia. Estou sempre evoluindo, aprendendo e construindo soluções que me desafiem tecnicamente.
 
-Projetos Diversificados: Desde pequenos scripts e utilitários até projetos mais complexos, estou sempre experimentando com diferentes tecnologias e ideias.<br>
+Se quiser trocar ideias, colaborar ou dar feedback, fique à vontade para abrir uma issue ou me chamar nas redes.
 
-Aprendizado Contínuo: Cada projeto é uma oportunidade para aprender algo novo. À medida que evoluo como desenvolvedor, compartilho meu progresso e novos insights aqui.<br>
-
-Colaboração e Feedback: Sinta-se à vontade para explorar, clonar e usar o que encontrar aqui. Se você tiver sugestões, melhorias ou apenas quiser dizer "olá", fique à vontade para abrir uma issue ou enviar um pull request.<br>
-
-</div>
-Entre em Contato
-Se você tiver alguma pergunta, sugestão ou apenas quiser conversar sobre tecnologia e programação, sinta-se à vontade para me contatar. Você pode me encontrar aqui no GitHub ou em minhas redes sociais listadas em meu perfil.
-
-Obrigado por visitar e espero que você encontre algo interessante e útil neste repositório! 😄🚀
+🚀 Construindo, aprendendo e evoluindo — todos os dias.
