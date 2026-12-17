@@ -23,12 +23,12 @@
 ![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
 
 <div align="start">
-Sou Desenvolvedor Full Stack com experiência em React, Node.js, JavaScript, TypeScript, Next.js e SQL, criando aplicações modernas, responsivas e orientadas à performance. Tenho histórico profissional em desenvolvimento web, atuando com integração de APIs, otimização de interfaces, SEO, deploy em produção e colaboração com equipes de design e produto.
+Sou Desenvolvedor Full Stack, com experiência no desenvolvimento de aplicações web utilizando React, Next.js, Node.js, JavaScript, TypeScript e SQL. Tenho atuado na construção de soluções modernas, responsivas e orientadas à performance, trabalhando com integração de APIs, otimização de interfaces, SEO, deploy em produção e colaboração com equipes de design e produto.
 
-Atualmente aprofundo meus conhecimentos em algoritmos, C e estruturas de dados na 42 Porto, onde obtive a maior pontuação entre 250 participantes na Piscine.
+Atualmente, estou aprofundando meus conhecimentos em algoritmos, linguagem C e estruturas de dados na **42 Porto, em Portugal**, onde conquistei o **1º lugar no ranking da Piscine, entre 250 participantes**. Essa experiência fortaleceu minha capacidade de resolução de problemas, autonomia e adaptação a novos desafios técnicos.
 
-Aqui no GitHub você encontra meus projetos, estudos e experimentos com tecnologias que utilizo no dia a dia. Estou sempre evoluindo, aprendendo e construindo soluções que me desafiem tecnicamente.
+Neste GitHub, compartilho projetos, estudos e experimentos que refletem minha evolução como desenvolvedor e meu interesse em explorar novas tecnologias, aprimorar boas práticas e construir soluções eficientes.
 
-Se quiser trocar ideias, colaborar ou dar feedback, fique à vontade para abrir uma issue ou me chamar nas redes.
+Estou sempre aberto a trocar conhecimentos, colaborar em projetos e receber feedback. Fique à vontade para explorar meus repositórios ou entrar em contato pelas minhas redes.
 
-🚀 Construindo, aprendendo e evoluindo — todos os dias.
+🚀 **Construindo soluções, aprendendo continuamente e evoluindo a cada desafio.**
