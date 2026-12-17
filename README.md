@@ -1,63 +1,43 @@
-# Bem-vindo ao meu GitHub! 👋
+### Bem-vindo ao Meu GitHub!
 
-\<div align="center">
+<div>
+    <div style="display: inline_block"><br>
+        <h1>Melhores Tecnologias</h1>
+        <img align="center" height="30" width="40" alt="js-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+        <img align="center" height="30" width="40" alt="react-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+        <img align="center" height="30" width="40" alt="html-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+        <img align="center" height="30" width="40" alt="css-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+        <img align="center" height="30" width="40" alt="nodejs-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+    </div>
 
-&#x20; \<h2>Full Stack Developer | Building solutions through code\</h2>
+    <div>
+        <h1>Redes Sociais</h1>
+        <div>
 
-&#x20; \<p>     Desenvolvedor Full Stack apaixonado por tecnologia, resolução de problemas e desenvolvimento de software.   \</p>
+            <a href="https://instagram.com/leynvc" target="_blank">
+                <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
+            </a>
 
-\</div>
+            <a href="mailto:ley.desenvolvedor@gmail.com">
+                <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+            </a>
 
----
+            <a href="https://www.linkedin.com/in/wr-dev" target="_blank">
+                <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+            </a>
 
-## 🚀 Tecnologias
+        </div>
+    </div>
 
-\<div align="left">   \<img align="center" height="40" width="40" alt="JavaScript" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)">   \<img align="center" height="40" width="40" alt="TypeScript" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)">   \<img align="center" height="40" width="40" alt="React" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg)">   \<img align="center" height="40" width="40" alt="Next.js" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg)">   \<img align="center" height="40" width="40" alt="Node.js" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg)">   \<img align="center" height="40" width="40" alt="HTML5" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg)">   \<img align="center" height="40" width="40" alt="CSS3" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)">   \<img align="center" height="40" width="40" alt="C" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg)">   \<img align="center" height="40" width="40" alt="PostgreSQL" src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)"> \</div>
+    <div align="start">
+        Sou Desenvolvedor Full Stack com experiência em React, Node.js, JavaScript, TypeScript, Next.js e SQL, criando aplicações modernas, responsivas e orientadas à performance. Tenho histórico profissional em desenvolvimento web, atuando com integração de APIs, otimização de interfaces, SEO, deploy em produção e colaboração com equipes de design e produto.
 
-## 👨‍💻 Sobre mim
+        Atualmente aprofundo meus conhecimentos em algoritmos, C e estruturas de dados na 42 Porto, onde obtive a maior pontuação entre 250 participantes na Piscine.
 
-Sou Desenvolvedor Full Stack com experiência em desenvolvimento de aplicações web, utilizando tecnologias como React, Next.js, Node.js, JavaScript, TypeScript e SQL.
+        Aqui no GitHub você encontra meus projetos, estudos e experimentos com tecnologias que utilizo no dia a dia. Estou sempre evoluindo, aprendendo e construindo soluções que me desafiem tecnicamente.
 
-Ao longo da minha trajetória profissional, trabalhei na construção de interfaces modernas e responsivas, integração de APIs REST, otimização de aplicações, SEO e implantação de projetos em produção.
+        Se quiser trocar ideias, colaborar ou dar feedback, fique à vontade para abrir uma issue ou me chamar nas redes.
 
-Também tive a oportunidade de estudar na **42 Porto, em Portugal**, uma experiência intensiva de aprendizado baseada em projetos, colaboração e resolução de problemas.
-
-Durante a Piscine, conquistei o **1º lugar no ranking**, destacando-me entre os participantes pelo desempenho técnico e capacidade de aprendizado.
-
-Atualmente, continuo aprofundando meus conhecimentos em algoritmos, estruturas de dados, arquitetura de software e boas práticas de desenvolvimento.
-
-Acredito que escrever código é apenas parte do trabalho: entender problemas, construir soluções eficientes e evoluir continuamente são igualmente importantes.
-
-## 📚 Atualmente estudando
-
-- Algoritmos e estruturas de dados.
-- C e fundamentos da computação.
-- Arquitetura de software e boas práticas.
-- Backend com C# e .NET.
-- Desenvolvimento de aplicações escaláveis.
-
-## 🌐 Conecte-se comigo
-
-\<div align="left">
-
-&#x20; \<a href="[https://instagram.com/leynvc](https://instagram.com/leynvc)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram">
-&#x20; \</a>
-
-&#x20; \<a href="mailto\:ley.desenvolvedor\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail">
-&#x20; \</a>
-
-&#x20; \<a href="[https://www.linkedin.com/in/wr-dev](https://www.linkedin.com/in/wr-dev)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-**Construindo, aprendendo e evoluindo constantemente.** 🚀
-
-\</div>
+        🚀 Construindo, aprendendo e evoluindo — todos os dias.
+    </div>
+</div>
